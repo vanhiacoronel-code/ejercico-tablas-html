@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabla de Horarios de Clase</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f9f9f9;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            border: 3px solid #000;
+            border-radius: 20px;
+            padding: 15px;
+            background-color: #fff;
+            max-width: 1000px;
+            width: 100%;
+        }
+        .header-title {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 8px;
+        }
+        th {
+            font-weight: bold;
+            text-transform: uppercase;
+            padding: 12px 5px;
+            border: 1px solid #000;
+            border-radius: 12px;
+            background-color: #fff;
+            box-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+        }
+        td {
+            text-align: center;
+            padding: 10px 5px;
+            font-size: 14px;
+            border: 1px solid #000;
+            border-radius: 12px;
+            font-weight: 500;
+        }
+        .col-horas { background-color: #ebdcf7; }
+        .col-lunes { background-color: #d1ecf1; }
+        .col-martes { background-color: #f8d7da; }
+        .col-miercoles { background-color: #fff3cd; }
+        .col-jueves { background-color: #fbcbc9; }
+        .col-viernes { background-color: #d4edda; }
+        
+        .receso {
+            background-color: #f1f1f1;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        .empty-cell {
+            border: 1px solid #000;
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-title">TABLA DE HORARIOS DE CLASE</div>
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 14%;">Horarios</th>
+                <th style="width: 17%;">Lunes</th>
+                <th style="width: 17%;">Martes</th>
+                <th style="width: 17%;">Miércoles</th>
+                <th style="width: 17%;">Jueves</th>
+                <th style="width: 17%;">Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="col-horas">07:00 - 07:40</td>
+                <td class="col-lunes">Educ. Física</td>
+                <td class="col-martes">Culto<br>Desarrollo Personal</td>
+                <td class="col-miercoles">Física</td>
+                <td class="col-jueves">Guaraní</td>
+                <td class="col-viernes">Matemática</td>
+            </tr>
+            <tr>
+                <td class="col-horas">07:40 - 08:20</td>
+                <td class="col-lunes">Educ. Física</td>
+                <td class="col-martes">Literatura</td>
+                <td class="col-miercoles">Física</td>
+                <td class="col-jueves">Literatura</td>
+                <td class="col-viernes">Matemática</td>
+            </tr>
+            <tr>
+                <td class="col-horas">08:20 - 09:00</td>
+                <td class="col-lunes">Química</td>
+                <td class="col-martes">Literatura</td>
+                <td class="col-miercoles">Física</td>
+                <td class="col-jueves">Literatura</td>
+                <td class="col-viernes">Laboratorio</td>
+            </tr>
+            <tr>
+                <td class="col-horas">09:00 - 09:40</td>
+                <td class="col-lunes">Química</td>
+                <td class="col-martes">Historia y Geografía</td>
+                <td class="col-miercoles">Química</td>
+                <td class="col-jueves">Literatura</td>
+                <td class="col-viernes">Laboratorio</td>
+            </tr>
+            <tr>
+                <td class="col-horas">09:40 - 10:20</td>
+                <td class="col-lunes">Ciencias</td>
+                <td class="col-martes">Historia y Geografía</td>
+                <td class="col-miercoles">Química</td>
+                <td class="col-jueves">Educación Vial</td>
+                <td class="col-viernes">Laboratorio</td>
+            </tr>
+            <tr>
+                <td class="col-horas">10:20 - 10:50</td>
+                <td colspan="5" class="receso">RECESO</td>
+            </tr>
+            <tr>
+                <td class="col-horas">10:50 - 11:30</td>
+                <td class="col-lunes">Ciencias</td>
+                <td class="col-martes">Coreano</td>
+                <td class="col-miercoles">Laboratorio</td>
+                <td class="col-jueves">Educación Vial</td>
+                <td class="col-viernes">Laboratorio</td>
+            </tr>
+            <tr>
+                <td class="col-horas">11:30 - 12:10</td>
+                <td class="col-lunes">Inglés</td>
+                <td class="col-martes">Guaraní</td>
+                <td class="col-miercoles">Laboratorio</td>
+                <td class="col-jueves">Administración<br>Financiera</td>
+                <td class="col-viernes">Hardware</td>
+            </tr>
+            <tr>
+                <td class="col-horas">12:10 - 12:50</td>
+                <td class="col-lunes">Inglés</td>
+                <td class="col-martes">Guaraní</td>
+                <td class="col-miercoles">Matemática</td>
+                <td class="col-jueves">Administración<br>Financiera</td>
+                <td class="col-viernes">Hardware</td>
+            </tr>
+            <tr>
+                <td class="col-horas">12:50 - 13:30</td>
+                <td class="col-lunes">Inglés</td>
+                <td class="col-martes">Guaraní</td>
+                <td class="col-miercoles">Matemática</td>
+                <td class="col-jueves">Administración<br>Financiera</td>
+                <td class="col-viernes">Hardware</td>
+            </tr>
+            <tr>
+                <td class="col-horas">13:30 - 14:00</td>
+                <td colspan="5" class="receso">RECESO (Almuerzo)</td>
+            </tr>
+            <tr>
+                <td class="col-horas">14:00 - 16:00</td>
+                <td class="col-lunes">Software<br>Hardware</td>
+                <td class="empty-cell"></td>
+                <td class="empty-cell"></td>
+                <td class="col-jueves">Algorítmica</td>
+                <td class="col-viernes">Matemática Aplicada</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
